@@ -1,0 +1,44 @@
+*{
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    line-height: 1.6rem;
+}
+
+#container{
+    width: 250px;
+    border: 2px solid blue;
+    border-radius: 15px;
+    margin: 50px auto;
+    padding: 20px 30px;
+    font-size: 20px;
+    background-color: aliceblue;
+
+}
+.stock-item{
+    text-align: left;
+
+}
+
+.red{
+    color: red;
+    font-size: 20px;
+}
+
+.green{
+    color:green;
+   font-size: 20px;
+}
+
+.grey{
+    color: grey;
+    font-size: 20px;
+}
+
+#price-div{
+    display: flex;
+    justify-content: start;
+    align-items: start;
+    gap: 20px;
+  
+}
